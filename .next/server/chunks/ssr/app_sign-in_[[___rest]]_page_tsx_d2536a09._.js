@@ -1,0 +1,3 @@
+module.exports=[87309,a=>{"use strict";var b=a.i(87924),c=a.i(31583),d=a.i(98003),e=a.i(50944);function f(){let{isSignedIn:a}=(0,d.useUser)();return a&&(0,e.redirect)("/dashboard"),(0,b.jsxs)("div",{className:"flex items-center justify-center min-h-screen",children:[(0,b.jsx)(c.SignIn,{}),";"]})}a.s(["default",()=>f])}];
+
+//# sourceMappingURL=app_sign-in_%5B%5B___rest%5D%5D_page_tsx_d2536a09._.js.map

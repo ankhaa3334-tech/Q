@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/articles/[id]/route": "/api/articles/[id]",
+  "/api/articles/route": "/api/articles",
+  "/api/attempts/route": "/api/attempts",
+  "/api/my-articles/route": "/api/my-articles",
+  "/api/quizzes/[id]/route": "/api/quizzes/[id]",
+  "/api/quizzes/route": "/api/quizzes",
+  "/api/summarize/route": "/api/summarize",
+  "/api/users/sync/route": "/api/users/sync",
+  "/dashboard/history/[id]/page": "/dashboard/history/[id]",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/quiz/[id]/page": "/dashboard/quiz/[id]",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/sign-in/[[...rest]]/page": "/sign-in/[[...rest]]",
+  "/sign-up/[[...rest]]/page": "/sign-up/[[...rest]]"
+}
