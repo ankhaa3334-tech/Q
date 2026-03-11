@@ -4,8 +4,8 @@ const nextConfig: NextConfig = {
   /* config options here */
   env: {
     DATABASE_URL:
-      "postgresql://neondb_owner:npg_NuZ8XaWnHm5M@ep-rapid-bread-ad2x5b1b-pooler.c-2.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
-    API_KEY: "AIzaSyA88X1iD8qIJOeVjDRU-KQbcsAnG3035Ko",
+      "postgresql://neondb_owner:npg_Uq2ELtWG0nwo@ep-blue-cell-ah3d4pxe-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
+    API_KEY: "AIzaSyDaDUXa3e09f_CH6-LJnXlJl-S7O_VhgkE  ",
   },
 };
 
